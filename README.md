@@ -38,5 +38,3 @@ This project is the final practice for Week 1. It combines Git, GitHub, SSH, Lin
 I had a few issues with branches, moving files between branches, and using tar commands. After practicing and checking the commands, I solved the problems and understood the workflow better.
 ```
 
-هذا بسيط وواضح ويناسب متطلبات المهمة.
-
